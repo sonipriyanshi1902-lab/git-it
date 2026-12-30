@@ -1,1 +1,2 @@
-# git-it
+# git-it happy hour
+
